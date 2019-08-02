@@ -8,3 +8,5 @@ MATPLAN offers the following key features:
 * 	![](https://github.com/wasp2019/MATPLAN/blob/master/wiki/icons8-expand-64.png)**Scalability** – MATPLAN was designed to handle up to 8760 time-division intervals, thousands of generation expansion planning configuration candidates and long-term planning time horizon (e.g., 15-30 years). 
 * 	![](https://github.com/wasp2019/MATPLAN/blob/master/wiki/icons8-github-64.png)**Open-source and cost effectiveness** – Implementation and use of MATLAB deemed to be cost-effective as it was built as an open source software tool that allows free public access and no need for any commercial software dependency or licenses.
 * 	![](https://github.com/wasp2019/MATPLAN/blob/master/wiki/icons8-usb-connector-64.png)**Parallel Computing Capability** – MATPLAN provided an optional parallel computing version that allows the users to leverage the MATLAB Parallel Computing Toolbox ™ for higher computational efficiency and speed up the calculation process. 
+
+[Developer Resources](https://github.com/wasp2019/MATPLAN/wiki/Developer-resources)
